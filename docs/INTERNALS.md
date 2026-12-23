@@ -1,4 +1,4 @@
-Русский · [English version](INTERNALS_EN.md)
+[English](INTERNALS_EN.md) · Русский · [Українська](INTERNALS_UK.md)
 
 # Эмулятор PC AT на PIC32MZ — особенности реализации
 

@@ -1,4 +1,4 @@
-Русский · [English version](DISKS_EN.md)
+[English](DISKS_EN.md) · Русский · [Українська](DISKS_UK.md)
 
 # SD-карта и образы дисков
 

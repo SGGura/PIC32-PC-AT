@@ -1,4 +1,4 @@
-[Русская версия](HARDWARE.md) · English
+English · [Русская версия](HARDWARE.md) · [Українська](HARDWARE_UK.md)
 
 # Hardware
 

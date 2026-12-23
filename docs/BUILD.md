@@ -1,4 +1,4 @@
-Русский · [English version](BUILD_EN.md)
+[English](BUILD_EN.md) · Русский · [Українська](BUILD_UK.md)
 
 # Сборка и прошивка
 

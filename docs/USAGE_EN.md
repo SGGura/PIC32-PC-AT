@@ -1,4 +1,4 @@
-[Русская версия](USAGE.md) · English
+English · [Русская версия](USAGE.md) · [Українська](USAGE_UK.md)
 
 # Using the emulator
 

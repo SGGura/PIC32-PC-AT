@@ -1,4 +1,4 @@
-[Русская версия](COMPATIBILITY.md) · English
+English · [Русская версия](COMPATIBILITY.md) · [Українська](COMPATIBILITY_UK.md)
 
 # Compatibility and speed
 

@@ -1,4 +1,4 @@
-[Русская версия](HOSTLINK.md) · English
+English · [Русская версия](HOSTLINK.md) · [Українська](HOSTLINK_UK.md)
 
 # UART control and the pcat_link.py utility
 

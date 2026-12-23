@@ -1,4 +1,4 @@
-[Русская версия](FAQ.md) · English
+English · [Русская версия](FAQ.md) · [Українська](FAQ_UK.md)
 
 # Questions and troubleshooting
 

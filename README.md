@@ -59,8 +59,9 @@ More screenshots: [docs/SCREENSHOTS_EN.md](docs/SCREENSHOTS_EN.md).
 
 ## Documentation
 
-Every document exists in Russian (`X.md`) and in English (`X_EN.md`); the
-link at the top of each file switches the language.
+Every document exists in English (`X_EN.md`), Russian (`X.md`) and
+Ukrainian (`X_UK.md`); the link at the top of each file switches the
+language.
 
 | Document | What it covers |
 |---|---|

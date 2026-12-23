@@ -38,7 +38,7 @@ Commander, Prince of Persia із заставкою та музикою, Windows
 | ![Prince of Persia](docs/img/30_prince_title.png) | ![Prince of Persia](docs/img/32_prince_game.png) |
 | Prince of Persia 1.3, EGA, музика через OPL2 | Prince of Persia, гра |
 
-Більше знімків — у [docs/SCREENSHOTS_EN.md](docs/SCREENSHOTS_EN.md).
+Більше знімків — у [docs/SCREENSHOTS_UK.md](docs/SCREENSHOTS_UK.md).
 
 ---
 
@@ -59,35 +59,34 @@ Commander, Prince of Persia із заставкою та музикою, Windows
 
 ## Документація
 
-Документація є англійською (`X_EN.md`) і російською (`X.md`); посилання на
-початку кожного файлу перемикає мову. Українською перекладено лише цей
-README.
+Кожен документ є англійською (`X_EN.md`), російською (`X.md`) та
+українською (`X_UK.md`) мовами; посилання на початку файлу перемикає мову.
 
 | Документ | Про що |
 |---|---|
-| [docs/HARDWARE_EN.md](docs/HARDWARE_EN.md) | Плата: принципова схема (PDF і PNG), мікросхеми, усі виводи, живлення, схема звукового виходу, перенесення на іншу плату |
-| [docs/BUILD_EN.md](docs/BUILD_EN.md) | Збирання прошивки в MPLAB X і з командного рядка, прошивання PICkit, налаштування, карта вихідних кодів, помилки збирання |
-| [docs/DISKS_EN.md](docs/DISKS_EN.md) | SD-картка й образи: три способи зробити завантажувальну дискету MS-DOS, жорсткі диски, перенесення файлів, встановлення Windows 3.1 та ігор, що робити, якщо DOS не завантажується |
-| [docs/USAGE_EN.md](docs/USAGE_EN.md) | Робота з емулятором: завантаження, екран POST, перезапуск, клавіатури, миша і сенсорний екран, екран, пам'ять, журнал UART |
-| [docs/HOSTLINK_EN.md](docs/HOSTLINK_EN.md) | Керування через UART і утиліта `pcat_link.py`: клавіші, екран, знімки, файли |
-| [docs/SOUND_EN.md](docs/SOUND_EN.md) | PC Speaker, Sound Blaster 2.0, OPL2: налаштування програм, перевірка, будова |
-| [docs/COMPATIBILITY_EN.md](docs/COMPATIBILITY_EN.md) | Що перевірено, швидкість, відомі обмеження |
-| [docs/SCREENSHOTS_EN.md](docs/SCREENSHOTS_EN.md) | Знімки екрана з плати |
-| [docs/FAQ_EN.md](docs/FAQ_EN.md) | Запитання і несправності |
-| [docs/ARCHITECTURE_EN.md](docs/ARCHITECTURE_EN.md) | Як влаштований емулятор: головний цикл, процесор, пам'ять, BIOS, відео, звук — для доопрацювання коду |
-| [docs/INTERNALS_EN.md](docs/INTERNALS_EN.md) | Журнал розробника: рішення, виміри і знайдені помилки |
-| [THIRD_PARTY_EN.md](THIRD_PARTY_EN.md) | Чужий код у проєкті та його ліцензії |
+| [docs/HARDWARE_UK.md](docs/HARDWARE_UK.md) | Плата: принципова схема (PDF і PNG), мікросхеми, усі виводи, живлення, схема звукового виходу, перенесення на іншу плату |
+| [docs/BUILD_UK.md](docs/BUILD_UK.md) | Збирання прошивки в MPLAB X і з командного рядка, прошивання PICkit, налаштування, карта вихідних кодів, помилки збирання |
+| [docs/DISKS_UK.md](docs/DISKS_UK.md) | SD-картка й образи: три способи зробити завантажувальну дискету MS-DOS, жорсткі диски, перенесення файлів, встановлення Windows 3.1 та ігор, що робити, якщо DOS не завантажується |
+| [docs/USAGE_UK.md](docs/USAGE_UK.md) | Робота з емулятором: завантаження, екран POST, перезапуск, клавіатури, миша і сенсорний екран, екран, пам'ять, журнал UART |
+| [docs/HOSTLINK_UK.md](docs/HOSTLINK_UK.md) | Керування через UART і утиліта `pcat_link.py`: клавіші, екран, знімки, файли |
+| [docs/SOUND_UK.md](docs/SOUND_UK.md) | PC Speaker, Sound Blaster 2.0, OPL2: налаштування програм, перевірка, будова |
+| [docs/COMPATIBILITY_UK.md](docs/COMPATIBILITY_UK.md) | Що перевірено, швидкість, відомі обмеження |
+| [docs/SCREENSHOTS_UK.md](docs/SCREENSHOTS_UK.md) | Знімки екрана з плати |
+| [docs/FAQ_UK.md](docs/FAQ_UK.md) | Запитання і несправності |
+| [docs/ARCHITECTURE_UK.md](docs/ARCHITECTURE_UK.md) | Як влаштований емулятор: головний цикл, процесор, пам'ять, BIOS, відео, звук — для доопрацювання коду |
+| [docs/INTERNALS_UK.md](docs/INTERNALS_UK.md) | Журнал розробника: рішення, виміри і знайдені помилки |
+| [THIRD_PARTY_UK.md](THIRD_PARTY_UK.md) | Чужий код у проєкті та його ліцензії |
 
 ## Швидкий старт
 
-1. Зберіть плату за [docs/HARDWARE_EN.md](docs/HARDWARE_EN.md) або візьміть
+1. Зберіть плату за [docs/HARDWARE_UK.md](docs/HARDWARE_UK.md) або візьміть
    сумісну.
 2. Прошийте готовий файл [release/PC_AT_v0.04.hex](release/PC_AT_v0.04.hex)
-   через PICkit 4/5 або MPLAB IPE ([docs/BUILD_EN.md](docs/BUILD_EN.md)).
+   через PICkit 4/5 або MPLAB IPE ([docs/BUILD_UK.md](docs/BUILD_UK.md)).
    Той самий файл є в [релізі v0.04](https://github.com/SGGura/PIC32-PC-AT/releases/tag/v0.04).
 3. Підготуйте SD-картку FAT32 з образами дисків `DOS.IMG` (завантажувальна
    дискета MS-DOS) і, за бажанням, `HDD.IMG`
-   ([docs/DISKS_EN.md](docs/DISKS_EN.md)). Образів із чужими програмами в
+   ([docs/DISKS_UK.md](docs/DISKS_UK.md)). Образів із чужими програмами в
    репозиторії немає — потрібні власні копії DOS і програм. Скрипти в
    [tools/disk](tools/disk) допомагають їх зробити:
 
@@ -116,7 +115,7 @@ python firmware\PC_AT.X\Tools\pcat_link.py -p COM5 img put /HDD.IMG mygame /
 
 MPLAB X 6.20, XC32 4.21, PIC32MZ-EF DFP 1.4.168: відкрийте `firmware/PC_AT.X`,
 виберіть конфігурацію `Testing`, Clean and Build. Збирання з командного
-рядка описано в [docs/BUILD_EN.md](docs/BUILD_EN.md).
+рядка описано в [docs/BUILD_UK.md](docs/BUILD_UK.md).
 
 Зауваження: XC32 4.21 при `-O3` генерував неправильні пролози для коротких
 обробників переривань `IPLnAUTO` (`v0` зберігався нижче `sp` уже після
@@ -165,7 +164,7 @@ PC тоді не планувалося. Потім на тій самій пл�
   версії: матриця 8×7, клавіші підписані як на «Мікро-80», замість Shift і
   Ctrl — СС і УС, є РУС, але немає Alt, Esc, Backspace і F1–F12. Для PC
   відсутні клавіші набираються через РУС
-  ([USAGE_EN.md](docs/USAGE_EN.md#built-in-micro-80-keyboard)), а повноцінна
+  ([USAGE_UK.md](docs/USAGE_UK.md#вбудована-клавіатура-мікро-80)), а повноцінна
   клавіатура підключається через PS/2.
 - **Загальна будова прошивки** залишилася від емулятора 8080: один головний
   цикл без ОС, який по черзі виконує блок команд процесора, обслуговує
@@ -178,7 +177,7 @@ PC тоді не планувалося. Потім на тій самій пл�
   звук — ШІМ на одному виводі.
 
 Докладніше про те, що з цього випливає для коду, — у
-[docs/ARCHITECTURE_EN.md](docs/ARCHITECTURE_EN.md#where-this-design-comes-from).
+[docs/ARCHITECTURE_UK.md](docs/ARCHITECTURE_UK.md#звідки-такий-устрій).
 
 ## Стан проєкту
 
@@ -186,7 +185,7 @@ PC тоді не планувалося. Потім на тій самій пл�
 це не повна модель IBM PC/AT. Немає VGA, співпроцесора, послідовного і
 паралельного портів для зовнішніх пристроїв (COM1 зайнятий мишею), Sound
 Blaster Pro/16 і OPL3. Докладно — у
-[docs/COMPATIBILITY_EN.md](docs/COMPATIBILITY_EN.md).
+[docs/COMPATIBILITY_UK.md](docs/COMPATIBILITY_UK.md).
 
 ## Автори
 
@@ -204,7 +203,7 @@ Blaster Pro/16 і OPL3. Докладно — у
 
 Код проєкту — під ліцензією з файлу [LICENSE](LICENSE). Чужі компоненти
 (FatFs, скрипт компонувальника Microchip) — під власними ліцензіями, див.
-[THIRD_PARTY_EN.md](THIRD_PARTY_EN.md).
+[THIRD_PARTY_UK.md](THIRD_PARTY_UK.md).
 
 MS-DOS, Windows, Prince of Persia, Norton SI, Volkov Commander та інші
 програми на знімках належать їхнім правовласникам. До репозиторію вони не

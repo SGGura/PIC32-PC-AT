@@ -1,4 +1,4 @@
-Русский · [English version](ARCHITECTURE_EN.md)
+[English](ARCHITECTURE_EN.md) · Русский · [Українська](ARCHITECTURE_UK.md)
 
 # Как устроен эмулятор
 

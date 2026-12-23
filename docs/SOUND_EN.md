@@ -1,4 +1,4 @@
-[Русская версия](SOUND.md) · English
+English · [Русская версия](SOUND.md) · [Українська](SOUND_UK.md)
 
 # Sound
 

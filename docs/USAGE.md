@@ -1,4 +1,4 @@
-Русский · [English version](USAGE_EN.md)
+[English](USAGE_EN.md) · Русский · [Українська](USAGE_UK.md)
 
 # Работа с эмулятором
 

@@ -1,4 +1,4 @@
-[Русская версия](THIRD_PARTY.md) · English
+English · [Русская версия](THIRD_PARTY.md) · [Українська](THIRD_PARTY_UK.md)
 
 # Third-party components
 

@@ -1,4 +1,4 @@
-Русский · [English version](HARDWARE_EN.md)
+[English](HARDWARE_EN.md) · Русский · [Українська](HARDWARE_UK.md)
 
 # Аппаратная часть
 

@@ -1,4 +1,4 @@
-[Русская версия](BUILD.md) · English
+English · [Русская версия](BUILD.md) · [Українська](BUILD_UK.md)
 
 # Building and flashing
 

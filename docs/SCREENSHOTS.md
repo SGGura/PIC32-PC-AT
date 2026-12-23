@@ -1,4 +1,4 @@
-Русский · [English version](SCREENSHOTS_EN.md)
+[English](SCREENSHOTS_EN.md) · Русский · [Українська](SCREENSHOTS_UK.md)
 
 # Снимки экрана
 

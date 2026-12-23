@@ -1,4 +1,4 @@
-[Русская версия](ARCHITECTURE.md) · English
+English · [Русская версия](ARCHITECTURE.md) · [Українська](ARCHITECTURE_UK.md)
 
 # How the emulator works
 

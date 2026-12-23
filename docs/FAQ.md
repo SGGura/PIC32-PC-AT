@@ -1,4 +1,4 @@
-Русский · [English version](FAQ_EN.md)
+[English](FAQ_EN.md) · Русский · [Українська](FAQ_UK.md)
 
 # Вопросы и неисправности
 

@@ -1,4 +1,4 @@
-Русский · [English version](THIRD_PARTY_EN.md)
+[English](THIRD_PARTY_EN.md) · Русский · [Українська](THIRD_PARTY_UK.md)
 
 # Сторонние компоненты
 

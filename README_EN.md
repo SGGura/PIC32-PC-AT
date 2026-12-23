@@ -18,7 +18,7 @@ with Sound Blaster sound and AdLib music).
 
 [![Video: the board running](docs/video/demo_poster.jpg)](docs/video/demo.mp4)
 
-[Video of the board](docs/video/demo.mp4) (3 min, 20 MB): boot, Volkov
+[Video of the board](docs/video/demo.mp4) (3 min, 9 MB): boot, Volkov
 Commander, Prince of Persia with its intro and music, Windows 3.1 with
 Solitaire.
 

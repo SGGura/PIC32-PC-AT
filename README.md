@@ -18,7 +18,7 @@ Persia со звуком Sound Blaster и музыкой AdLib).
 
 [![Видео: плата в работе](docs/video/demo_poster.jpg)](docs/video/demo.mp4)
 
-[Видео с платой](docs/video/demo.mp4) (3 мин, 20 МБ): загрузка, Volkov
+[Видео с платой](docs/video/demo.mp4) (3 мин, 9 МБ): загрузка, Volkov
 Commander, Prince of Persia с заставкой и музыкой, Windows 3.1 с
 «Косынкой».
 

@@ -17,7 +17,7 @@ Screenshots of the 320×200 mode are enlarged 2× without smoothing.
 
 ## Video
 
-[Video of the board](video/demo.mp4) (3 min, 20 MB), shot with a phone:
+[Video of the board](video/demo.mp4) (3 min, 9 MB), shot with a phone:
 the same things as in the screenshots below, but on the board's screen and
 with sound.
 

@@ -17,7 +17,7 @@ python firmware\PC_AT.X\Tools\pcat_link.py -p COM5 shot имя.png
 
 ## Видео
 
-[Видео с платой](video/demo.mp4) (3 мин, 20 МБ) снято на телефон: в
+[Видео с платой](video/demo.mp4) (3 мин, 9 МБ) снято на телефон: в
 нём то же, что на снимках ниже, но на экране платы и со звуком.
 
 [![Видео: плата в работе](video/demo_poster.jpg)](video/demo.mp4)

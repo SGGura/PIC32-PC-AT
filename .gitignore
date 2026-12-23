@@ -1,0 +1,23 @@
+# MPLAB X: machine-specific and generated files
+firmware/PC_AT.X/build/
+firmware/PC_AT.X/dist/
+firmware/PC_AT.X/debug/
+firmware/PC_AT.X/nbproject/private/
+firmware/PC_AT.X/nbproject/Makefile-local-*.mk
+firmware/PC_AT.X/nbproject/Makefile-genesis.properties
+firmware/PC_AT.X/nbproject/Package-*.bash
+firmware/PC_AT.X/MPLABXLog.xml*
+*.o
+*.d
+*.elf
+*.map
+
+# Python
+__pycache__/
+*.pyc
+
+# Disk images and other software are not part of the repository
+*.IMG
+*.img
+*.VHD
+*.wav

@@ -51,7 +51,7 @@ Contents:
 The schematic of the original board: [schematic/micro80.pdf](schematic/micro80.pdf)
 (8 sheets). The board is called "Micro-80": it was made for an emulator of
 that computer, and the PC/AT came to it later (see
-[README](../README_EN.md#project-history)). So the schematic has parts the
+[README](../README.md#project-history)). So the schematic has parts the
 PC emulator does not need.
 
 | Sheet | What is on it | Picture |
@@ -237,7 +237,7 @@ An optional keyboard with the layout of the Micro-80 computer (a Soviet
 hobby computer published in Radio magazine in 1983, based on the
 KR580VM80A, an 8080 clone). It is left over from the first version of the
 firmware for this board, a Micro-80 emulator (see
-[README](../README_EN.md#project-history)); for the PC, the missing keys
+[README](../README.md#project-history)); for the PC, the missing keys
 are typed via РУС (the Russian/Latin layout key).
 
 

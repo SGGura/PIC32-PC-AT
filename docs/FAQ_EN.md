@@ -17,7 +17,7 @@ on the same base. The keyboard is left over from the first version. PC keys that
 it does not have are typed via the РУС key (the Russian/Latin switch key)
 ([USAGE_EN.md](USAGE_EN.md#built-in-micro-80-keyboard)); it is more convenient to
 connect a PS/2 keyboard. More details in
-[README](../README_EN.md#project-history).
+[README](../README.md#project-history).
 
 **Where do I get MS-DOS and programs?**
 They are not in the repository: they are protected by copyright. You need your

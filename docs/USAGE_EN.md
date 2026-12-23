@@ -147,7 +147,7 @@ Special combinations:
 An 8×7 key matrix keyboard plus separate РУС, УС and СС keys.
 It was made for the first firmware of this board — an emulator of the
 Micro-80 computer, so its legends and key set come from the Micro-80, not from
-the PC ([project history](../README_EN.md#project-history)).
+the PC ([project history](../README.md#project-history)).
 Letters, digits and symbols are typed as labelled on the keys. PC keys
 that it lacks are reached via РУС (Rus/Lat):
 

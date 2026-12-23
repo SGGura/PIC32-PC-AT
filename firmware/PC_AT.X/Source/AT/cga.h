@@ -15,6 +15,7 @@
 void CGA_SetMode(uint8_t mode);
 void CGA_SelectDisplay(uint8_t mode);
 void CGA_SetBlink(int on);	/* 0: attr bit7 = bright background */
+int CGA_GetBlink(void);		/* 0: attribute bit 7 = bright background */
 void CGA_Invalidate(void);	/* text: redraw all rows (palette/font/TFT changed) */
 uint8_t CGA_GetMode(void);
 int CGA_IsGraphics(void);

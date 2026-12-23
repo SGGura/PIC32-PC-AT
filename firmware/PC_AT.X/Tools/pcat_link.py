@@ -827,6 +827,8 @@ def send_keys(link, codes):
 def read_screen(link, attr=False):
     d = link.request("SCREEN", bytes([1 if attr else 0]), timeout=3.0)
     mode, cols, rows, cx, cy = d[:5]
+    bright_bg = bool(mode & 0x80)      # blinking off: attr bit 7 = bright background
+    mode &= 0x7F
     body = d[5:]
     lines = []
     for r in range(rows):
@@ -835,7 +837,8 @@ def read_screen(link, attr=False):
             lines.append((row[0::2].decode("cp437"), bytes(row[1::2])))
         else:
             lines.append(body[r * cols:(r + 1) * cols].decode("cp437"))
-    return dict(mode=mode, cols=cols, rows=rows, cursor=(cx, cy), lines=lines)
+    return dict(mode=mode, cols=cols, rows=rows, cursor=(cx, cy), lines=lines,
+                bright_bg=bright_bg)
 
 
 def printable(t):
@@ -945,6 +948,7 @@ def shot_text(link, path):
     sx = 2 if cols <= 40 else 1              # 40-column modes: double width
     pal = [bytes(c) for c in EGA_RGB]
     cx, cy = s["cursor"]
+    bgm = 15 if s.get("bright_bg") else 7
     rows = []
     for r, (chars, attrs) in enumerate(s["lines"]):
         codes = chars.encode("cp437", "replace")
@@ -952,7 +956,7 @@ def shot_text(link, path):
             row = bytearray()
             for c in range(cols):
                 a = attrs[c] if c < len(attrs) else 7
-                fg, bg = pal[a & 15], pal[(a >> 4) & 7]
+                fg, bg = pal[a & 15], pal[(a >> 4) & bgm]
                 bits = font[codes[c] if c < len(codes) else 32][y]
                 if r == cy and c == cx and y >= 12:
                     bits = 0xFF

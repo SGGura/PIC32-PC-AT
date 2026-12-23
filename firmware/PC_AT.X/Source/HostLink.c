@@ -695,7 +695,8 @@ static uint16_t cmd_info(uint8_t *b)
 }
 
 /* SCREEN reply sent straight from video memory (no buffer):
- * mode cols rows cx cy, then cols*rows chars (flags bit0: char,attr pairs) */
+ * mode cols rows cx cy, then cols*rows chars (flags bit0: char,attr pairs).
+ * Bit 7 of mode: blinking is off, attribute bit 7 is a bright background. */
 static void screen_reply(uint8_t seq, uint8_t flags)
 {
 	ScrInfo si;
@@ -710,7 +711,7 @@ static void screen_reply(uint8_t seq, uint8_t flags)
 	hdr[3] = seq;
 	hdr[4] = ST_OK;
 	put16(&hdr[5], (uint16_t)(5u + n));
-	hdr[7] = si.mode;
+	hdr[7] = (uint8_t)(si.mode | (CGA_GetBlink() ? 0u : 0x80u));
 	hdr[8] = si.cols;
 	hdr[9] = si.rows;
 	hdr[10] = si.cx;

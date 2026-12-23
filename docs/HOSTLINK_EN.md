@@ -209,6 +209,12 @@ on the TFT only and does not appear in the screenshot; the Windows cursor does (
 draws it in video memory). A text screenshot takes 0.3 s; for EGA
 640×350, 112 KB of video memory is transferred — a couple of seconds.
 
+If a program has turned blinking off (INT 10h AX=1003h, as Norton
+Utilities 6 and many shells do), the top bit of the attribute means a
+bright background. The firmware reports this in bit 7 of the mode byte of
+the SCREEN reply, and `shot` draws the background the same way as the
+board's screen.
+
 All screenshots in the documentation were taken with this command
 ([SCREENSHOTS_EN.md](SCREENSHOTS_EN.md)).
 

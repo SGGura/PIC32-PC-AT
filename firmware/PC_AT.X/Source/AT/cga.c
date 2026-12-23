@@ -35,6 +35,11 @@ void CGA_SetBlink(int on)
 	force_all = 1;
 }
 
+int CGA_GetBlink(void)
+{
+	return cga_blink;
+}
+
 #include "font_cp437_8x8.inc"
 
 static const uint16_t pal4_0[4] =

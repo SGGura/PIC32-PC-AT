@@ -42,6 +42,14 @@ Volkov Commander after boot: C: on the left, D: on the right.
 Norton SI 4.5: 80286 processor, EGA 256 KB, 4 MB extended and 3 MB expanded
 memory, performance index 14.7 relative to the IBM XT.
 
+![SYSINFO 6: CPU speed](img/23_sysinfo6_cpu.png)
+
+SYSINFO from Norton Utilities 6, Benchmarks → CPU speed: Computing Index 7.5
+against 4.4 for an IBM AT 286/8 MHz, so the emulator is 1.7 times faster
+than a real AT. SYSINFO estimates the clock at 25–26 MHz. SI 4.5 and
+SYSINFO 6 compute their indexes differently, so 14.7 and 7.5 do not
+contradict each other.
+
 ![SBTEST](img/20_sbtest.png)
 
 [SBTEST](../demos/SBTEST): Sound Blaster found at address 220h, DSP version

@@ -2,6 +2,11 @@ English · [Русская версия](README_RU.md) · [Українська]
 
 # PIC32-PC-AT — an IBM PC/AT 286 emulator on a PIC32MZ microcontroller
 
+> 🤖 **Developed together with AI:** this project was written by
+> [SGGura](https://github.com/SGGura) together with the AI model
+> **Claude Opus 5.5** (`claude-opus-5-5`) by Anthropic, in Claude Code.
+> Every change was checked on the real board.
+
 Firmware for a board based on the **PIC32MZ2048EFH100** (252 MHz, 512 KB
 RAM) with 8 MB of external PSRAM, a 480×320 TFT screen and an SD card. The
 board works as an IBM PC/AT personal computer: an 80286 CPU (real and
@@ -197,9 +202,11 @@ hardware.
 Most of the PC/AT emulator (Sound Blaster and OPL2, the mouse, EMS and XMS,
 control over the UART, fixes to the 80286 core and the EGA), the test
 programs in `demos/`, the utilities in `tools/` and the documentation in
-both languages were written together with
-[Claude](https://www.anthropic.com/claude) (Anthropic), an AI coding
-assistant. Every change was checked on the board.
+three languages were written together with the AI model
+**[Claude Opus 5.5](https://www.anthropic.com/claude)** (`claude-opus-5-5`,
+Anthropic) in Claude Code. Commits made with it carry the
+`Co-Authored-By: Claude Opus 5.5` line, which is why GitHub shows
+"SGGura and claude" as their authors. Every change was checked on the board.
 
 ## License
 
